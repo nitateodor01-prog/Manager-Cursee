@@ -1,0 +1,1 @@
+v4: design iPad, sidebar retractabil, Bani în cont, transportatori, TVA 21%, IRPF 1%, data documentelor combinata, cheltuieli filtrabile, dashboard grupat.
